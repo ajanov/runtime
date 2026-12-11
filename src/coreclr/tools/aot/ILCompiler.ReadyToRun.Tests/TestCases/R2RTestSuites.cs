@@ -1464,6 +1464,7 @@ public class R2RTestSuites
             Assert.Contains(Enumerable.Range(1, ordinals.Length - 1), index => ordinals[index] > ordinals[index - 1] + 1);
             WasmR2RAssert.AssertRuntimeFunctionGroups(reader);
             WasmR2RAssert.AssertRuntimeFunctionDump(reader);
+            WasmR2RAssert.AssertWasmDisassembly(reader);
         }
         finally
         {
